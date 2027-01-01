@@ -1,0 +1,35 @@
+name: 4P3X IntentCore™ community test feedback
+description: Report an ordinary issue with a fictional example
+title: "[4P3X IntentCore™] "
+body:
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Before posting
+      options:
+        - label: This report has no personal data, credentials or sensitive security details.
+          required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version and broad platform
+      placeholder: v0.7.0 on Android
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Observation
+      options:
+        - Passed
+        - Failed
+        - Unavailable
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Fictional steps and expected and observed behaviour
+      description: Never paste chats, raw exports or private screenshots.
+    validations:
+      required: true
