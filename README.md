@@ -57,6 +57,8 @@ The three apps share a local worksheet simulator. Only 4P3X IntentBench™ suppl
 
 Call Kyzel on [+44 7513 621668](tel:+447513621668) for project enquiries.
 
+[Try ChemQuest™ Community Edition](https://kyzelkreates.github.io/4P3X-ChemQuest/) · What changes when you tilt a molecule? Compare a change of view with a change in structure in lesson 11. [Help test the beta](https://github.com/kyzelkreates/4P3X-ChemQuest#help-test-the-beta).
+
 ## Licence
 
 [MIT](LICENSE) covers the files here, including the community icon. See [branding](BRANDING.md) for information about names and separate artwork. [Security](SECURITY.md) · [Changes](CHANGELOG.md) · [Roadmap](ROADMAP.md).
