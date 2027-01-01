@@ -6,6 +6,16 @@ Review the conditions, costs and permissions behind a plan.
 
 This is an offline-first beta with an HTML app and Android wrapper. It has no analytics service, paid API dependency or bundled remote model. Use fictional data for your first run.
 
+[![MIT](https://img.shields.io/badge/licence-MIT-b3fa75)](https://github.com/kyzelkreates/4P3X-IntentCore/blob/main/LICENSE) [![Community beta](https://img.shields.io/badge/beta-v0.7.0-b87bfa)](https://github.com/kyzelkreates/4P3X-IntentCore/releases/tag/v0.7.0)
+
+**[Try the five-minute test](https://github.com/kyzelkreates/4P3X-IntentCore/issues/1)**
+
+Open Check who does what. Enter “Alex owes Sam £20” and “Sam owes Alex £20”. Choose Check wording and look for Payment direction. Then change £20 to £25 and compare again.
+
+Related projects — [4P3X Bridge™](https://github.com/kyzelkreates/4P3X-Bridge) · [4P3X IntentBench™](https://github.com/kyzelkreates/4P3X-IntentBench)
+
+[Take the three-project challenge](CHALLENGE.md)
+
 ## Community boundary
 
 This edition uses invented examples. Its worksheet records observations only. No result grants real permission. See [how the simulator and tests work](COMMUNITY.md).
